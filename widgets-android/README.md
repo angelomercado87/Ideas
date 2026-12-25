@@ -15,7 +15,7 @@ El contenido vive en claude.ai, no en la APK. Para actualizarlo desde Claude, en
 - `contenido/kpis`: `items` (`kpi`, `persp`, `unidad`, `real`, `meta`, `mejor`: alto o bajo), `corte`, `fuente`, `actualizado`, `ejemplo` (poner `false` con cifras reales).
 - `contenido/entregables`: `items` (`n`, `cuando`, `resp`), `nota`.
 
-Panel, Tareas y Plan son vistas en vivo de sus artefactos: se actualizan en el original.
+Panel, Tareas y Plan leen una copia de sus artefactos en `privado/panel`, `privado/tareas` y `privado/plan`, visible solo para el dueño y los editores. Cada copia lleva su fecha de corte y se reemplaza al actualizar el original.
 
 Compilar y probar ambas apps: `gradle assembleDebug lintDebug testDebugUnitTest` (requiere Android SDK 35 y Java 17+).
 No subir a este repositorio archivos con pendientes reales.
