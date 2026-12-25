@@ -1,0 +1,4 @@
+# EJEMPLO FICTICIO. Formato: AAAA-MM-DD | pendiente | origen
+2027-01-04 | Ejemplo: enviar informe | Correo
+2027-01-08 | Ejemplo: revisar propuesta | Drive
+ | Ejemplo: pendiente sin fecha | Manual
