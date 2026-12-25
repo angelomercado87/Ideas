@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app">Portal CG</string>
+    <string name="panel">Panel</string>
+    <string name="tareas">Tareas 2027</string>
+    <string name="kpis">KPIs</string>
+    <string name="vademecum">Vademécum</string>
+    <string name="sin_navegador">Instala Chrome u otro navegador para abrir el portal</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="panel" android:icon="@drawable/icono" android:shortcutShortLabel="@string/panel">
+        <intent android:action="android.intent.action.VIEW" android:targetPackage="com.amo.portal" android:targetClass="com.amo.portal.AbrirPortal">
+            <extra android:name="seccion" android:value="panel" />
+        </intent>
+    </shortcut>
+    <shortcut android:shortcutId="tareas" android:icon="@drawable/icono" android:shortcutShortLabel="@string/tareas">
+        <intent android:action="android.intent.action.VIEW" android:targetPackage="com.amo.portal" android:targetClass="com.amo.portal.AbrirPortal">
+            <extra android:name="seccion" android:value="seguimiento" />
+        </intent>
+    </shortcut>
+    <shortcut android:shortcutId="kpis" android:icon="@drawable/icono" android:shortcutShortLabel="@string/kpis">
+        <intent android:action="android.intent.action.VIEW" android:targetPackage="com.amo.portal" android:targetClass="com.amo.portal.AbrirPortal">
+            <extra android:name="seccion" android:value="kpis" />
+        </intent>
+    </shortcut>
+    <shortcut android:shortcutId="vademecum" android:icon="@drawable/icono" android:shortcutShortLabel="@string/vademecum">
+        <intent android:action="android.intent.action.VIEW" android:targetPackage="com.amo.portal" android:targetClass="com.amo.portal.AbrirPortal">
+            <extra android:name="seccion" android:value="vademecum" />
+        </intent>
+    </shortcut>
+</shortcuts>
